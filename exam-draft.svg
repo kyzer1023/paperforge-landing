@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 510" width="600" height="510">
+  <title>Marked-up calculus midterm draft</title>
+  <defs>
+    <linearGradient id="cover" x2=".9" y2=".2">
+      <stop stop-color="#ffac69"/>
+      <stop offset="1" stop-color="#e96927"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".45" y2="1">
+      <stop stop-color="white"/>
+      <stop offset=".84" stop-color="#fffcf6"/>
+      <stop offset="1" stop-color="#f8f2e9"/>
+    </linearGradient>
+    <linearGradient id="curl" x1=".3" x2=".8" y1=".3" y2=".8">
+      <stop stop-color="#fbf4e8"/>
+      <stop offset=".5" stop-color="#fff"/>
+      <stop offset="1" stop-color="#d3c6b5"/>
+    </linearGradient>
+    <linearGradient id="metal">
+      <stop stop-color="#938476"/>
+      <stop offset=".17" stop-color="#e9e4dc"/>
+      <stop offset=".32" stop-color="#fffdf8"/>
+      <stop offset=".52" stop-color="#d8d0c3"/>
+      <stop offset=".85" stop-color="#83766a"/>
+      <stop offset="1" stop-color="#b3a896"/>
+    </linearGradient>
+    <linearGradient id="wood">
+      <stop stop-color="#dea66d"/>
+      <stop offset=".33" stop-color="#ffe0af"/>
+      <stop offset=".72" stop-color="#efbc84"/>
+      <stop offset="1" stop-color="#bd7b48"/>
+    </linearGradient>
+    <linearGradient id="eraser">
+      <stop stop-color="#d96a52"/>
+      <stop offset=".24" stop-color="#ffa58a"/>
+      <stop offset=".7" stop-color="#f67a60"/>
+      <stop offset="1" stop-color="#c55240"/>
+    </linearGradient>
+    <filter id="stack" x="-50%" y="-30%" width="200%" height="175%">
+      <feDropShadow dx="2" dy="14" stdDeviation="12" flood-color="#613616" flood-opacity=".16"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="2" flood-color="#6a4a27" flood-opacity=".11"/>
+    </filter>
+    <filter id="sheet" x="-35%" y="-30%" width="170%" height="170%">
+      <feDropShadow dx="-2" dy="5" stdDeviation="6" flood-color="#65492f" flood-opacity=".19"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#705435" flood-opacity=".12"/>
+    </filter>
+    <filter id="pencil" x="-200%" y="-30%" width="500%" height="175%">
+      <feDropShadow dx="6" dy="6" stdDeviation="5" flood-color="#61381d" flood-opacity=".24"/>
+      <feDropShadow dx="1" dy="2" stdDeviation="1" flood-color="#563117" flood-opacity=".18"/>
+    </filter>
+    <filter id="clip" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="1" dy="2" stdDeviation="1" flood-color="#503016" flood-opacity=".3"/>
+    </filter>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 16V0h16" stroke="#dfdcd5" stroke-width="1.2" fill="none"/>
+    </pattern>
+  </defs>
+
+  <!-- Layers of paper -->
+  <g filter="url(#stack)">
+    <rect x="106" y="53" width="318" height="393" rx="9" transform="rotate(-11 265 250)" fill="url(#cover)" stroke="#ed813d"/>
+    <rect x="119" y="48" width="324" height="410" rx="7" transform="rotate(-4 281 253)" fill="#fffbf0" stroke="#ddd2bd" filter="url(#sheet)"/>
+    <g transform="translate(139 39) rotate(6 165 210)">
+      <path d="M7 0H323Q330 0 330 7V382Q320 402 292 420H7Q0 420 0 413V7Q0 0 7 0Z" fill="url(#paper)" stroke="#dfd9d0" filter="url(#sheet)"/>
+      <path d="M292 420Q303 408 299 392Q321 392 330 382Q319 405 292 420Z" fill="url(#curl)" stroke="#dcd3c6" filter="url(#clip)"/>
+
+      <!-- Metal clip -->
+      <g transform="translate(36 -10) rotate(-5)" fill="none" stroke-linecap="round">
+        <path d="M0 9V7C0 -4 18 -4 18 7V44C18 55 5 55 5 45V15C5 9 13 9 13 15V40" stroke="#918678" stroke-width="3.8" filter="url(#clip)"/>
+        <path d="M-.5 9V7C-.5 -4 17.5 -4 17.5 7V44C17.5 55 4.5 55 4.5 45V15C4.5 9 12.5 9 12.5 15V40" stroke="#f9f8f6" stroke-width="1.6"/>
+      </g>
+
+      <g font-family="Arial, sans-serif" fill="#383734">
+        <text x="31" y="70" font-size="12" font-weight="bold" letter-spacing="2.1" fill="#716e67">MIDTERM EXAM</text>
+        <text x="30" y="109" font-family="Georgia, 'Times New Roman', serif" font-size="37" letter-spacing="-1.3">Calculus I</text>
+        <g transform="translate(223 54) rotate(-9 38 15)" fill="#c64a1b">
+          <rect x="0" y="0" width="76" height="30" rx="5" fill="#fff4ea" stroke="#df733f" stroke-width="1.5"/>
+          <text x="38" y="20" text-anchor="middle" font-weight="bold" font-size="13" letter-spacing="1.5">DRAFT</text>
+        </g>
+        <path d="M30 128h270" stroke="#99938b"/>
+        <g font-size="15">
+          <text x="31" y="162" font-weight="bold">1.</text>
+          <text x="55" y="162">Find the derivative of the function.</text>
+          <text x="55" y="198" font-size="22" font-style="italic" font-family="Georgia, 'Times New Roman', serif">f(x) = 3x² + 2x − 5</text>
+          <path d="M234 189q6 1 10 7 11-17 30-26-17 14-28 33-5 1-12-14Z" fill="#df591f" stroke="#df591f" stroke-linejoin="round"/>
+          <path d="M30 222h270" stroke="#d7d3cb"/>
+          <text x="31" y="252" font-weight="bold">2.</text>
+          <text x="55" y="252">Sketch the graph of <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18">y = x² − 4.</tspan></text>
+        </g>
+        <g transform="translate(168 324)">
+          <rect x="-112" y="-48" width="224" height="112" fill="url(#grid)"/>
+          <path d="M-109 0H108m-5-3 5 3-5 3M0 61V-48m-3 5 3-5 3 5" fill="none" stroke="#706f69" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.2"/>
+          <path d="M-86 -42Q0 137 86 -42" fill="none" stroke="#dd541e" stroke-width="3.4" stroke-linecap="round"/>
+          <g font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">
+            <text x="6" y="-39">y</text>
+            <text x="99" y="15">x</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Sharpened hexagonal pencil -->
+  <g transform="translate(408 403) rotate(28)" filter="url(#pencil)">
+    <path d="M-15-308v-24q0-7 7-7H8q7 0 7 7v24Z" fill="url(#eraser)"/>
+    <path d="M-15-49H15L1-1Q0 2-1-1Z" fill="url(#wood)"/>
+    <path d="M-15-303H15V-45Q11-53 7-44Q0-55-7-44Q-11-53-15-45Z" fill="#ef691f"/>
+    <path d="M-15-303H-7V-44Q-11-53-15-45Z" fill="#ffad54"/>
+    <path d="M15-303H7V-44Q11-53 15-45Z" fill="#bf4015"/>
+    <path d="M-7-303V-45M7-303V-45" stroke="#ffb065" stroke-width="1"/>
+    <path d="M-4-11Q0-14 4-11L1-1Q0 2-1-1Z" fill="#3b3430"/>
+    <rect x="-15.5" y="-316" width="31" height="29" rx="2" fill="url(#metal)" stroke="#988e80" stroke-width=".6"/>
+    <path d="M-15-312H15M-15-309H15M-15-295H15M-15-292H15" stroke="#70685e" opacity=".7"/>
+    <path d="M-15-311H15M-15-308H15M-15-294H15M-15-291H15" stroke="#fff" opacity=".8"/>
+  </g>
+
+  <!-- Folded paper plane and flight path -->
+  <path d="M6 407c47 27 93-13 75-37-16-21-46 8-22 22 26 16 55-17 48-62" fill="none" stroke="#bd652e" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 7"/>
+  <g transform="translate(17 275) rotate(-8 72 35)" filter="url(#sheet)">
+    <path d="M0 25 145 0 53 51Z" fill="#ffa567"/>
+    <path d="M53 51 145 0 69 83Z" fill="#d34c18"/>
+    <path d="M69 83 73 56 145 0Z" fill="#9e3813"/>
+    <path d="M70 55 145 0 119 87Z" fill="#f77834"/>
+    <path d="M0 25 145 0 53 51M70 55 145 0" stroke="#ffc390" fill="none" stroke-linejoin="round"/>
+  </g>
+  <path d="m490 42 7-19m8 30 22-17m-13 34 17-4" fill="none" stroke="#e36122" stroke-width="4.5" stroke-linecap="round"/>
+</svg>
